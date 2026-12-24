@@ -1,9 +1,11 @@
-# Theory and Mathematical Derivations
+# Phase 1 Theory and Mathematical Derivations: Frozen-Base Side Transformer
 
 This document collects the mathematical formulations, parameter and memory
 scaling laws, identifiability analyses, and statistical derivations underlying
-the frozen-base ladder side-transformer (`src/ladder/`) and the P5 evaluation
-campaign (`eval/`, `docs/P5_REPORT.md`, `docs/SCALING_THESIS.md`). Every
+**Phase 1**: the frozen-base ladder side-transformer (`src/ladder/`) and the P5
+evaluation campaign (`eval/`, `docs/P5_REPORT.md`, `docs/SCALING_THESIS.md`).
+For **Phase 2** (native-weight continual meta-learning on `Qwen3.5-4B`), see
+[`docs/CONTINUAL_LEARNING_THEORY.md`](CONTINUAL_LEARNING_THEORY.md). Every
 equation and numerical bound below corresponds directly to the implemented
 PyTorch modules and verified empirical logs.
 

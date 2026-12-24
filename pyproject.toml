@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "curious-training"
-version = "0.1.0"
-description = "Frozen-base ladder side-transformer architecture, mathematical analysis, and position-resolved evaluation."
+version = "0.2.0"
+description = "Continual learning and bilevel meta-gradient experiments on coding agents (native fast-weight updates + frozen-base side transformer)."
 readme = "README.md"
 license = { file = "LICENSE" }
 requires-python = ">=3.11"
@@ -15,11 +15,12 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
+native-meta = [
+    "transformers>=5.0",
+    "safetensors>=0.4",
+]
 analysis = [
     "matplotlib>=3.8",
-]
-hf = [
-    "transformers>=4.45",
 ]
 dev = [
     "pytest>=8.0",
